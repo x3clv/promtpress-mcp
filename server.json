@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.promtpress/ads",
+  "description": "Buy Telegram subscribers and website traffic, billed per verified result from a prepaid balance. The agent can spend within a mandate but can never add or withdraw funds.",
+  "version": "1.0.0",
+  "websiteUrl": "https://promtpress.com/mcp",
+  "repository": {
+    "url": "https://github.com/promtpress/promtpress-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.promtpress.com/mcp"
+    }
+  ]
+}
