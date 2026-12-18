@@ -1,5 +1,7 @@
 # PromtPress Ads — MCP server
 
+[![mcptry](https://mcptry.com/badge/com.promtpress/ads)](https://mcptry.com/servers/com.promtpress/ads)
+
 Buy advertising from your AI assistant. PromtPress delivers **outcomes** —
 Telegram channel subscribers and website traffic — billed per verified result
 from a single prepaid balance.
